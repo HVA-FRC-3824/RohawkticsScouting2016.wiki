@@ -1,5 +1,3 @@
-[Home](Home)
-
 # Using the App #
 
 ## Startup ##
