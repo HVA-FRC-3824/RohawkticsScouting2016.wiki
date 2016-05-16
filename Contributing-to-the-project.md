@@ -1,4 +1,3 @@
-[Home](Home)
 #Contributing to the project#
 
 First thing is to make sure you have a solid understanding git and the git workflow that will be used with this project. Explanation are linked down below. If new to android programing then there is a developer site that explains and demonstrates how to do many things when creating an android app [here](http://developer.android.com/guide/index.html).
