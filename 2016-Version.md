@@ -1,4 +1,3 @@
-[Home](Home)
 # **2016 Version** #
 
 This is a page dedicated to things that are specific to the 2016 version of the app for the FIRST Stronghold game.  
