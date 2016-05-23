@@ -1,4 +1,5 @@
-###Other Scouting Apps###
+### Other Scouting Apps
+
 [Wildrank v2 by 111](https://github.com/nwalters512/wildrank-android-v2)
 
 [1678's super scouter](https://github.com/frc1678/super-scouter-2015-android)
