@@ -5,7 +5,8 @@ https://www.raspberrypi.org/forums/viewtopic.php?f=29&t=90728
 The default config file used by networking is /etc/network/interfaces works with wifi (wlan0) or eth(eth0) type of interfaces. It does not have entry for tethered device which android provides.
 
 So we need to edit this file on Pi and add entries to it for usb (usb0).
-#cat /etc/network/interfaces
+> cat /etc/network/interfaces
+```
 auto lo
 
 iface lo inet loopback
@@ -15,19 +16,22 @@ allow-hotplug wlan0
 iface wlan0 inet manual
 wpa-roam /etc/wpa_supplicant/wpa_supplicant.conf
 iface default inet dhcp
-#
+```
 The edit the file to provide hotplugging feature for usb0 type of interface which gets created when u start usb-tethering from android phone.
 Add below entries at the end of /etc/network/interfaces file.
+```
 allow-hotplug usb0
 iface usb0 inet dhcp
-
+```
 and then save the file.
-You need to restart the board or networking using #sudo /etc/init.d/networking restart
-
+You need to restart the board or networking using 
+```
+> sudo /etc/init.d/networking restart
+```
 Once this is done connect the phone to Pi using usb cable.
 Enable data on android and wait till it activates and then enable USB tethering.
 
-To see if the device is tethered, open a LXterminal session on pi and type #ifconfig
+To see if the device is tethered, open a LXterminal session on pi and type > ifconfig
 You should see interface usb0 is up and running with a valid IP assigned to it.
 
 ## Raspberry Pi -> Tablets
