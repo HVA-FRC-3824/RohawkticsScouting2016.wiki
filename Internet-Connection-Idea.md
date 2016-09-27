@@ -2,10 +2,12 @@ Phone -> Raspberry Pi -> Tablets
 
 ## Phone -> Raspberry Pi
 https://www.raspberrypi.org/forums/viewtopic.php?f=29&t=90728
+
 The default config file used by networking is /etc/network/interfaces works with wifi (wlan0) or eth(eth0) type of interfaces. It does not have entry for tethered device which android provides.
 
 So we need to edit this file on Pi and add entries to it for usb (usb0).
-> cat /etc/network/interfaces
+
+cat /etc/network/interfaces
 ```
 auto lo
 
